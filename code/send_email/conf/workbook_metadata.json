@@ -1,0 +1,10 @@
+{
+  "DSR_config": {
+        "workbook_name": "Daily Sales Revenue Dashboard Temp",
+        "views_name": ["MTD_JPY","MTD_SFX","MTD_UNT","MTD_JPY_G","MTD_SFX_G","MTD_UNT_G","QTD_JPY","QTD_SFX","QTD_UNT","QTD_JPY_G","QTD_SFX_G","QTD_UNT_G","YTD_JPY","YTD_SFX","YTD_UNT","YTD_JPY_G","YTD_SFX_G","YTD_UNT_G"]
+  },
+  "GSC_config": {
+        "workbook_name": "Gross Sales Comparision Dashboard",
+        "views_name": ["Gross Sales Comparision Dashboard"]
+  }
+}

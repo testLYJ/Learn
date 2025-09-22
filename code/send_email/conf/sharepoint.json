@@ -1,0 +1,5 @@
+{
+  "sharepoint_base_url": "https://bostonscientific.sharepoint.com/sites/ADHS3SYNC/",
+  "sharepoint_folder": "/sites/ADHS3SYNC/Shared%20Documents/{environment}/jp/commercial/hospital_budget/",
+  "secret_name": "edh_apacdatahub_ad_service_account"
+}

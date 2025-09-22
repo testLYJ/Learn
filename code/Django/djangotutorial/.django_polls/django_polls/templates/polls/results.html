@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<ul>
+{#                                                     传递了question这个参数#}
+{#return render(request, "polls/results.html", {"question": question})#}
+{% for choice in question.choice_set.all %}
+{#    pluralize 是 Django 模板语言中的一个过滤器，用于根据变量的值动态添加复数形式的后缀。具体来说：#}
+{#    如果变量的值是 1，pluralize 会返回空字符串。#}
+    {#如果变量的值不是 1，pluralize 会返回 s。#}
+{#    目的是英语当中的是不是复数，加不加s#}
+    <li>{{ choice.choice_text }} -- {{ choice.votes }} vote{{ choice.votes|pluralize }}</li>
+{% endfor %}
+</ul>
+</body>
+</html>
